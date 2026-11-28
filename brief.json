@@ -1,52 +1,52 @@
 {
-  "date": "Friday, 27 November 2026",
+  "date": "Saturday, 28 November 2026",
   "watchlist": [
     {
       "k": "Bitcoin",
-      "v": "$60,272",
-      "chg": "▼ 0.7%",
+      "v": "$58,969",
+      "chg": "▼ 4.1%",
       "dir": "down",
       "c": "#fb923c"
     },
     {
       "k": "Ethereum",
-      "v": "$1,689",
-      "chg": "▼ 0.6%",
+      "v": "$1,636",
+      "chg": "▼ 5.2%",
       "dir": "down",
       "c": "#818cf8"
     },
     {
       "k": "USD / ZAR",
-      "v": "R17.54",
+      "v": "R17.36",
       "chg": "spot",
       "dir": "up",
       "c": "#34d399"
     }
   ],
   "quote": {
-    "text": "Discipline is the bridge between goals and accomplishment.",
-    "by": "Jim Rohn"
+    "text": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
+    "by": "Winston Churchill"
   },
-  "joke": "Why did the scarecrow win an award? He was outstanding in his field.",
-  "edge": "Fix data quality first. A modest model on clean, well-governed data beats a frontier model on a mess.",
+  "joke": "I would tell you a UDP joke, but you might not get it.",
+  "edge": "Upskill the team, don't just buy tools. Adoption, not licences, is where the return lives.",
   "headlines": [
     {
       "tag": "South Africa · Business",
       "c": "#34d399",
-      "date": "27 Nov 2026",
-      "title": "El Niño, flooding put squeeze on SA fruit producers",
+      "date": "28 Nov 2026",
+      "title": "S&P upgrades SA to one notch below investment grade",
       "source": "Moneyweb",
-      "summary": "With growers cutting harvest forecasts for grapes and stone fruit.",
-      "link": "https://www.moneyweb.co.za/news/south-africa/el-nino-flooding-put-squeeze-on-sa-fruit-producers/"
+      "summary": "SA’s credit rating reaches its highest level since 2017.",
+      "link": "https://www.moneyweb.co.za/news/economy/sp-upgrades-sa-to-one-notch-below-investment-grade/"
     },
     {
       "tag": "Crypto · Trading & Developments",
       "c": "#fb923c",
-      "date": "27 Nov 2026",
-      "title": "Kalshi turns to small businesses as legal battles threaten forecasts on sports",
+      "date": "28 Nov 2026",
+      "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "summary": "",
-      "link": "https://www.coindesk.com/business/2026/11/27/kalshi-turns-to-small-businesses-as-legal-battles-threaten-forecasts-on-sports"
+      "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value"
     },
     {
       "tag": "AI Pulse",
@@ -59,8 +59,8 @@
     }
   ],
   "concept": {
-    "title": "AI Agents",
-    "body": "An agent is a model given tools and a goal, allowed to take multiple steps on its own — searching, calling systems, and acting. Power rises, but so does the need for guardrails and oversight.",
-    "takeaway": "Deploy agents on bounded, reversible tasks first; require approval before anything costly or irreversible."
+    "title": "Fine-tuning vs Prompting",
+    "body": "Prompting steers a general model with instructions; fine-tuning retrains it on your examples. Prompting is faster and cheaper; fine-tuning suits narrow, repeated jobs.",
+    "takeaway": "Exhaust prompting and RAG before paying for fine-tuning — most needs never require it."
   }
 }

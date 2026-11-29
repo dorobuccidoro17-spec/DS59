@@ -1,66 +1,66 @@
 {
-  "date": "Saturday, 28 November 2026",
+  "date": "Sunday, 29 November 2026",
   "watchlist": [
     {
       "k": "Bitcoin",
-      "v": "$58,969",
-      "chg": "▼ 4.1%",
-      "dir": "down",
+      "v": "$59,601",
+      "chg": "▲ 0.9%",
+      "dir": "up",
       "c": "#fb923c"
     },
     {
       "k": "Ethereum",
-      "v": "$1,636",
-      "chg": "▼ 5.2%",
-      "dir": "down",
+      "v": "$1,653",
+      "chg": "▲ 0.7%",
+      "dir": "up",
       "c": "#818cf8"
     },
     {
       "k": "USD / ZAR",
-      "v": "R17.36",
+      "v": "R17.37",
       "chg": "spot",
       "dir": "up",
       "c": "#34d399"
     }
   ],
   "quote": {
-    "text": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
-    "by": "Winston Churchill"
+    "text": "Whatever you are, be a good one.",
+    "by": "Abraham Lincoln"
   },
-  "joke": "I would tell you a UDP joke, but you might not get it.",
-  "edge": "Upskill the team, don't just buy tools. Adoption, not licences, is where the return lives.",
+  "joke": "Why do programmers prefer dark mode? Because light attracts bugs.",
+  "edge": "Assign clear AI ownership. Someone accountable for governance and outcomes prevents 'shadow AI' sprawl.",
   "headlines": [
     {
       "tag": "South Africa · Business",
       "c": "#34d399",
-      "date": "28 Nov 2026",
-      "title": "S&P upgrades SA to one notch below investment grade",
+      "date": "29 Nov 2026",
+      "title": "Sleeping with a subordinate gets CEOs fired, except for Jensen Huang",
       "source": "Moneyweb",
-      "summary": "SA’s credit rating reaches its highest level since 2017.",
-      "link": "https://www.moneyweb.co.za/news/economy/sp-upgrades-sa-to-one-notch-below-investment-grade/"
+      "summary": "Marking a stark departure from standard corporate governance, while setting a precedent that experts worry will resonate both inside the chipmaker and well beyond it.",
+      "link": "https://www.moneyweb.co.za/news/international/sleeping-with-a-subordinate-gets-ceos-fired-except-for-jensen-huang/"
     },
     {
       "tag": "Crypto · Trading & Developments",
       "c": "#fb923c",
-      "date": "28 Nov 2026",
-      "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
+      "date": "29 Nov 2026",
+      "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "summary": "",
-      "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value"
+      "link": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists"
     },
     {
       "tag": "AI Pulse",
       "c": "#818cf8",
-      "date": "27 Nov 2026",
-      "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+      "date": "28 Nov 2026",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
       "source": "AI",
-      "summary": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget.",
-      "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool.",
+      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
     }
   ],
   "concept": {
-    "title": "Fine-tuning vs Prompting",
-    "body": "Prompting steers a general model with instructions; fine-tuning retrains it on your examples. Prompting is faster and cheaper; fine-tuning suits narrow, repeated jobs.",
-    "takeaway": "Exhaust prompting and RAG before paying for fine-tuning — most needs never require it."
+    "title": "Hallucinations & Reliability",
+    "body": "Models can state false things with total confidence because they optimise for plausible text, not truth. Reliability comes from grounding, verification steps, and human review.",
+    "takeaway": "For anything customer- or board-facing, design a checking step; never ship raw model output unverified."
   }
 }

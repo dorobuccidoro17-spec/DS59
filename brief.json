@@ -1,18 +1,18 @@
 {
-  "date": "Sunday, 29 November 2026",
+  "date": "Monday, 30 November 2026",
   "watchlist": [
     {
       "k": "Bitcoin",
-      "v": "$59,601",
-      "chg": "▲ 0.9%",
-      "dir": "up",
+      "v": "$58,859",
+      "chg": "▼ 1.9%",
+      "dir": "down",
       "c": "#fb923c"
     },
     {
       "k": "Ethereum",
-      "v": "$1,653",
-      "chg": "▲ 0.7%",
-      "dir": "up",
+      "v": "$1,633",
+      "chg": "▼ 1.8%",
+      "dir": "down",
       "c": "#818cf8"
     },
     {
@@ -24,43 +24,43 @@
     }
   ],
   "quote": {
-    "text": "Whatever you are, be a good one.",
-    "by": "Abraham Lincoln"
+    "text": "Opportunities don't happen. You create them.",
+    "by": "Chris Grosser"
   },
-  "joke": "Why do programmers prefer dark mode? Because light attracts bugs.",
-  "edge": "Assign clear AI ownership. Someone accountable for governance and outcomes prevents 'shadow AI' sprawl.",
+  "joke": "I'm reading a book about anti-gravity. It's impossible to put down.",
+  "edge": "Keep a human in the loop for high-stakes calls. Let AI draft and triage; let people decide.",
   "headlines": [
     {
       "tag": "South Africa · Business",
       "c": "#34d399",
-      "date": "29 Nov 2026",
-      "title": "Sleeping with a subordinate gets CEOs fired, except for Jensen Huang",
+      "date": "30 Nov 2026",
+      "title": "Land Court keeps lost labour tenant claims alive",
       "source": "Moneyweb",
-      "summary": "Marking a stark departure from standard corporate governance, while setting a precedent that experts worry will resonate both inside the chipmaker and well beyond it.",
-      "link": "https://www.moneyweb.co.za/news/international/sleeping-with-a-subordinate-gets-ceos-fired-except-for-jensen-huang/"
+      "summary": "Department of Land Reform and Rural Development failed to notify landowners of claims for decades.",
+      "link": "https://www.moneyweb.co.za/news/south-africa/land-court-keeps-lost-labour-tenant-claims-alive/"
     },
     {
       "tag": "Crypto · Trading & Developments",
       "c": "#fb923c",
-      "date": "29 Nov 2026",
-      "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
+      "date": "30 Nov 2026",
+      "title": "DATs are attracting activist investors. Here’s what shareholders can expect",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "summary": "",
-      "link": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists"
+      "link": "https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect"
     },
     {
       "tag": "AI Pulse",
       "c": "#818cf8",
-      "date": "28 Nov 2026",
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "date": "30 Nov 2026",
+      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
       "source": "AI",
-      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool.",
-      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+      "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and…",
+      "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
     }
   ],
   "concept": {
-    "title": "Hallucinations & Reliability",
-    "body": "Models can state false things with total confidence because they optimise for plausible text, not truth. Reliability comes from grounding, verification steps, and human review.",
-    "takeaway": "For anything customer- or board-facing, design a checking step; never ship raw model output unverified."
+    "title": "Tokens & Context Windows",
+    "body": "Models read and bill in 'tokens' (word fragments), and a 'context window' caps how much they consider at once. Bigger context lets you feed more, but cost and latency rise with it.",
+    "takeaway": "Watch cost-per-task, not just cost-per-token — verbose prompts add up fast."
   }
 }

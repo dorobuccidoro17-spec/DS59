@@ -1,66 +1,66 @@
 {
-  "date": "Monday, 30 November 2026",
+  "date": "Tuesday, 01 December 2026",
   "watchlist": [
     {
       "k": "Bitcoin",
-      "v": "$58,859",
-      "chg": "▼ 1.9%",
+      "v": "$59,551",
+      "chg": "▼ 0.0%",
       "dir": "down",
       "c": "#fb923c"
     },
     {
       "k": "Ethereum",
-      "v": "$1,633",
-      "chg": "▼ 1.8%",
+      "v": "$1,660",
+      "chg": "▼ 0.2%",
       "dir": "down",
       "c": "#818cf8"
     },
     {
       "k": "USD / ZAR",
-      "v": "R17.37",
+      "v": "R17.39",
       "chg": "spot",
       "dir": "up",
       "c": "#34d399"
     }
   ],
   "quote": {
-    "text": "Opportunities don't happen. You create them.",
-    "by": "Chris Grosser"
+    "text": "Everything you've ever wanted is on the other side of fear.",
+    "by": "George Addair"
   },
-  "joke": "I'm reading a book about anti-gravity. It's impossible to put down.",
-  "edge": "Keep a human in the loop for high-stakes calls. Let AI draft and triage; let people decide.",
+  "joke": "Parallel lines have so much in common. It's a shame they'll never meet.",
+  "edge": "Measure ROI against a baseline. If you can't state the before-and-after number, you can't defend the spend.",
   "headlines": [
     {
       "tag": "South Africa · Business",
       "c": "#34d399",
-      "date": "30 Nov 2026",
-      "title": "Land Court keeps lost labour tenant claims alive",
+      "date": "01 Dec 2026",
+      "title": "SA plans asylum overhaul as cases pile up",
       "source": "Moneyweb",
-      "summary": "Department of Land Reform and Rural Development failed to notify landowners of claims for decades.",
-      "link": "https://www.moneyweb.co.za/news/south-africa/land-court-keeps-lost-labour-tenant-claims-alive/"
+      "summary": "Requiring migrants to seek refuge in the first safe country they reach.",
+      "link": "https://www.moneyweb.co.za/news-fast-news/sa-plans-asylum-overhaul-as-cases-pile-up/"
     },
     {
       "tag": "Crypto · Trading & Developments",
       "c": "#fb923c",
-      "date": "30 Nov 2026",
-      "title": "DATs are attracting activist investors. Here’s what shareholders can expect",
+      "date": "01 Dec 2026",
+      "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "summary": "",
-      "link": "https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect"
+      "link": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation"
     },
     {
       "tag": "AI Pulse",
       "c": "#818cf8",
-      "date": "30 Nov 2026",
-      "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+      "date": "01 Dec 2026",
+      "title": "Google will allow you to opt out of AI training without losing your search history",
       "source": "AI",
-      "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and…",
-      "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+      "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI…",
+      "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
     }
   ],
   "concept": {
-    "title": "Tokens & Context Windows",
-    "body": "Models read and bill in 'tokens' (word fragments), and a 'context window' caps how much they consider at once. Bigger context lets you feed more, but cost and latency rise with it.",
-    "takeaway": "Watch cost-per-task, not just cost-per-token — verbose prompts add up fast."
+    "title": "AI Governance & the EU AI Act",
+    "body": "Regulators increasingly require transparency, documentation, and risk classification for AI systems. Compliance is shifting from a legal afterthought to part of how you design and deploy.",
+    "takeaway": "Name an owner, document your models and data, and monitor use before you scale."
   }
 }

@@ -1,66 +1,66 @@
 {
-  "date": "Tuesday, 01 December 2026",
+  "date": "Thursday, 03 December 2026",
   "watchlist": [
     {
       "k": "Bitcoin",
-      "v": "$59,551",
-      "chg": "▼ 0.0%",
+      "v": "$59,055",
+      "chg": "▼ 1.7%",
       "dir": "down",
       "c": "#fb923c"
     },
     {
       "k": "Ethereum",
-      "v": "$1,660",
-      "chg": "▼ 0.2%",
+      "v": "$1,656",
+      "chg": "▼ 1.0%",
       "dir": "down",
       "c": "#818cf8"
     },
     {
       "k": "USD / ZAR",
-      "v": "R17.39",
+      "v": "R17.37",
       "chg": "spot",
       "dir": "up",
       "c": "#34d399"
     }
   ],
   "quote": {
-    "text": "Everything you've ever wanted is on the other side of fear.",
-    "by": "George Addair"
+    "text": "The best way to predict the future is to create it.",
+    "by": "Peter Drucker"
   },
-  "joke": "Parallel lines have so much in common. It's a shame they'll never meet.",
-  "edge": "Measure ROI against a baseline. If you can't state the before-and-after number, you can't defend the spend.",
+  "joke": "I told my computer I needed a break, and now it won't stop sending me KitKat ads.",
+  "edge": "Pilot small before you scale. Prove value on one workflow with a clear baseline before rolling anything out widely.",
   "headlines": [
     {
       "tag": "South Africa · Business",
       "c": "#34d399",
-      "date": "01 Dec 2026",
-      "title": "SA plans asylum overhaul as cases pile up",
+      "date": "03 Dec 2026",
+      "title": "Black November and the four horsemen",
       "source": "Moneyweb",
-      "summary": "Requiring migrants to seek refuge in the first safe country they reach.",
-      "link": "https://www.moneyweb.co.za/news-fast-news/sa-plans-asylum-overhaul-as-cases-pile-up/"
+      "summary": "Investors have repriced AI expectations, and considerable froth has come out of the market.",
+      "link": "https://www.moneyweb.co.za/moneyweb-opinion/soapbox/black-november-and-the-four-horsemen/"
     },
     {
       "tag": "Crypto · Trading & Developments",
       "c": "#fb923c",
-      "date": "01 Dec 2026",
-      "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
+      "date": "03 Dec 2026",
+      "title": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "summary": "",
-      "link": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation"
+      "link": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress"
     },
     {
       "tag": "AI Pulse",
       "c": "#818cf8",
-      "date": "01 Dec 2026",
-      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "date": "02 Dec 2026",
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
       "source": "AI",
-      "summary": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI…",
-      "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]",
+      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
     }
   ],
   "concept": {
-    "title": "AI Governance & the EU AI Act",
-    "body": "Regulators increasingly require transparency, documentation, and risk classification for AI systems. Compliance is shifting from a legal afterthought to part of how you design and deploy.",
-    "takeaway": "Name an owner, document your models and data, and monitor use before you scale."
+    "title": "Retrieval-Augmented Generation (RAG)",
+    "body": "RAG feeds a model your own documents at question time so answers are grounded in your data instead of the model's memory. It's how you get an assistant that 'knows' your business without retraining it.",
+    "takeaway": "RAG is usually the cheapest route to a trustworthy internal assistant — start here before fine-tuning."
   }
 }

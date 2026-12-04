@@ -1,17 +1,17 @@
 {
-  "date": "Thursday, 03 December 2026",
+  "date": "Friday, 04 December 2026",
   "watchlist": [
     {
       "k": "Bitcoin",
-      "v": "$59,055",
-      "chg": "▼ 1.7%",
+      "v": "$51,683",
+      "chg": "▼ 9.9%",
       "dir": "down",
       "c": "#fb923c"
     },
     {
       "k": "Ethereum",
-      "v": "$1,656",
-      "chg": "▼ 1.0%",
+      "v": "$1,568",
+      "chg": "▼ 2.5%",
       "dir": "down",
       "c": "#818cf8"
     },
@@ -24,43 +24,43 @@
     }
   ],
   "quote": {
-    "text": "The best way to predict the future is to create it.",
-    "by": "Peter Drucker"
+    "text": "Discipline is the bridge between goals and accomplishment.",
+    "by": "Jim Rohn"
   },
-  "joke": "I told my computer I needed a break, and now it won't stop sending me KitKat ads.",
-  "edge": "Pilot small before you scale. Prove value on one workflow with a clear baseline before rolling anything out widely.",
+  "joke": "Why did the scarecrow win an award? He was outstanding in his field.",
+  "edge": "Fix data quality first. A modest model on clean, well-governed data beats a frontier model on a mess.",
   "headlines": [
     {
       "tag": "South Africa · Business",
       "c": "#34d399",
-      "date": "03 Dec 2026",
-      "title": "Black November and the four horsemen",
+      "date": "04 Dec 2026",
+      "title": "Oil extends decline as glut outweighs renewed Mideast attacks",
       "source": "Moneyweb",
-      "summary": "Investors have repriced AI expectations, and considerable froth has come out of the market.",
-      "link": "https://www.moneyweb.co.za/moneyweb-opinion/soapbox/black-november-and-the-four-horsemen/"
+      "summary": "Brent for February fell 0.8% to $92.20 a barrel at 11:32 a.m. in Singapore.",
+      "link": "https://www.moneyweb.co.za/news/markets/oil-holds-decline-as-traders-weigh-renewed-attacks-global-glut/"
     },
     {
       "tag": "Crypto · Trading & Developments",
       "c": "#fb923c",
-      "date": "03 Dec 2026",
-      "title": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
+      "date": "04 Dec 2026",
+      "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "summary": "",
-      "link": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress"
+      "link": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning"
     },
     {
       "tag": "AI Pulse",
       "c": "#818cf8",
-      "date": "02 Dec 2026",
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "date": "03 Dec 2026",
+      "title": "Silicon Valley, is this your king?",
       "source": "AI",
-      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]",
-      "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"
     }
   ],
   "concept": {
-    "title": "Retrieval-Augmented Generation (RAG)",
-    "body": "RAG feeds a model your own documents at question time so answers are grounded in your data instead of the model's memory. It's how you get an assistant that 'knows' your business without retraining it.",
-    "takeaway": "RAG is usually the cheapest route to a trustworthy internal assistant — start here before fine-tuning."
+    "title": "AI Agents",
+    "body": "An agent is a model given tools and a goal, allowed to take multiple steps on its own — searching, calling systems, and acting. Power rises, but so does the need for guardrails and oversight.",
+    "takeaway": "Deploy agents on bounded, reversible tasks first; require approval before anything costly or irreversible."
   }
 }

@@ -1,18 +1,18 @@
 {
-  "date": "Saturday, 05 December 2026",
+  "date": "Sunday, 06 December 2026",
   "watchlist": [
     {
       "k": "Bitcoin",
-      "v": "$42,328",
-      "chg": "▼ 18.9%",
-      "dir": "down",
+      "v": "$46,048",
+      "chg": "▲ 7.4%",
+      "dir": "up",
       "c": "#fb923c"
     },
     {
       "k": "Ethereum",
-      "v": "$1,299",
-      "chg": "▼ 18.2%",
-      "dir": "down",
+      "v": "$1,422",
+      "chg": "▲ 8.6%",
+      "dir": "up",
       "c": "#818cf8"
     },
     {
@@ -24,43 +24,43 @@
     }
   ],
   "quote": {
-    "text": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
-    "by": "Winston Churchill"
+    "text": "Whatever you are, be a good one.",
+    "by": "Abraham Lincoln"
   },
-  "joke": "I would tell you a UDP joke, but you might not get it.",
-  "edge": "Upskill the team, don't just buy tools. Adoption, not licences, is where the return lives.",
+  "joke": "Why do programmers prefer dark mode? Because light attracts bugs.",
+  "edge": "Assign clear AI ownership. Someone accountable for governance and outcomes prevents 'shadow AI' sprawl.",
   "headlines": [
     {
       "tag": "South Africa · Business",
       "c": "#34d399",
-      "date": "05 Dec 2026",
-      "title": "Steak dinners, but no scoops: What it was like to cover Buffett",
+      "date": "06 Dec 2026",
+      "title": "Pyramid scheme victims take Lesotho banks to court",
       "source": "Moneyweb",
-      "summary": "I became a meticulous fact-checker because of him.",
-      "link": "https://www.moneyweb.co.za/news/international/steak-dinners-but-no-scoops-what-it-was-like-to-cover-buffett/"
+      "summary": "But most of the money has already been moved overseas or converted into cryptocurrency",
+      "link": "https://www.moneyweb.co.za/news/south-africa/pyramid-scheme-victims-take-lesotho-banks-to-court/"
     },
     {
       "tag": "Crypto · Trading & Developments",
       "c": "#fb923c",
       "date": "05 Dec 2026",
-      "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
+      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "summary": "",
-      "link": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper"
+      "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
     },
     {
       "tag": "AI Pulse",
       "c": "#818cf8",
-      "date": "04 Dec 2026",
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "date": "05 Dec 2026",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
       "source": "AI",
-      "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New…",
-      "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
     }
   ],
   "concept": {
-    "title": "Fine-tuning vs Prompting",
-    "body": "Prompting steers a general model with instructions; fine-tuning retrains it on your examples. Prompting is faster and cheaper; fine-tuning suits narrow, repeated jobs.",
-    "takeaway": "Exhaust prompting and RAG before paying for fine-tuning — most needs never require it."
+    "title": "Hallucinations & Reliability",
+    "body": "Models can state false things with total confidence because they optimise for plausible text, not truth. Reliability comes from grounding, verification steps, and human review.",
+    "takeaway": "For anything customer- or board-facing, design a checking step; never ship raw model output unverified."
   }
 }

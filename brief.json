@@ -1,66 +1,66 @@
 {
-  "date": "Sunday, 06 December 2026",
+  "date": "Monday, 07 December 2026",
   "watchlist": [
     {
       "k": "Bitcoin",
-      "v": "$46,048",
-      "chg": "▲ 7.4%",
+      "v": "$47,367",
+      "chg": "▲ 1.1%",
       "dir": "up",
       "c": "#fb923c"
     },
     {
       "k": "Ethereum",
-      "v": "$1,422",
-      "chg": "▲ 8.6%",
+      "v": "$1,456",
+      "chg": "▲ 0.0%",
       "dir": "up",
       "c": "#818cf8"
     },
     {
       "k": "USD / ZAR",
-      "v": "R17.41",
+      "v": "R17.43",
       "chg": "spot",
       "dir": "up",
       "c": "#34d399"
     }
   ],
   "quote": {
-    "text": "Whatever you are, be a good one.",
-    "by": "Abraham Lincoln"
+    "text": "Opportunities don't happen. You create them.",
+    "by": "Chris Grosser"
   },
-  "joke": "Why do programmers prefer dark mode? Because light attracts bugs.",
-  "edge": "Assign clear AI ownership. Someone accountable for governance and outcomes prevents 'shadow AI' sprawl.",
+  "joke": "I'm reading a book about anti-gravity. It's impossible to put down.",
+  "edge": "Keep a human in the loop for high-stakes calls. Let AI draft and triage; let people decide.",
   "headlines": [
     {
       "tag": "South Africa · Business",
       "c": "#34d399",
-      "date": "06 Dec 2026",
-      "title": "Pyramid scheme victims take Lesotho banks to court",
+      "date": "07 Dec 2026",
+      "title": "Sygnia profit jumps 16.4% as CEO runs ‘two businesses’ in the AI era",
       "source": "Moneyweb",
-      "summary": "But most of the money has already been moved overseas or converted into cryptocurrency",
-      "link": "https://www.moneyweb.co.za/news/south-africa/pyramid-scheme-victims-take-lesotho-banks-to-court/"
+      "summary": "Sygnia CEO Magda Wierzycka is rethinking how the asset manager operates in the age of artificial intelligence.",
+      "link": "https://www.moneyweb.co.za/news/companies-and-deals/sygnia-profit-jumps-16-4-as-ceo-runs-two-businesses-in-the-ai-era/"
     },
     {
       "tag": "Crypto · Trading & Developments",
       "c": "#fb923c",
-      "date": "05 Dec 2026",
-      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "date": "07 Dec 2026",
+      "title": "From Wall Street's trading floors to collateral: 3 tokenization trends for 2027",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "summary": "",
-      "link": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
+      "link": "https://www.coindesk.com/business/2026/12/07/from-wall-street-s-trading-floors-to-collateral-3-tokenization-trends-for-2027"
     },
     {
       "tag": "AI Pulse",
       "c": "#818cf8",
-      "date": "05 Dec 2026",
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "date": "07 Dec 2026",
+      "title": "Welcome to the age of AI paranoia",
       "source": "AI",
-      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works.",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
+      "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia"
     }
   ],
   "concept": {
-    "title": "Hallucinations & Reliability",
-    "body": "Models can state false things with total confidence because they optimise for plausible text, not truth. Reliability comes from grounding, verification steps, and human review.",
-    "takeaway": "For anything customer- or board-facing, design a checking step; never ship raw model output unverified."
+    "title": "Tokens & Context Windows",
+    "body": "Models read and bill in 'tokens' (word fragments), and a 'context window' caps how much they consider at once. Bigger context lets you feed more, but cost and latency rise with it.",
+    "takeaway": "Watch cost-per-task, not just cost-per-token — verbose prompts add up fast."
   }
 }

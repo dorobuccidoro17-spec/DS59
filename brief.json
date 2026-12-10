@@ -1,66 +1,66 @@
 {
-  "date": "Wednesday, 09 December 2026",
+  "date": "Thursday, 10 December 2026",
   "watchlist": [
     {
       "k": "Bitcoin",
-      "v": "$50,793",
-      "chg": "▲ 6.9%",
-      "dir": "up",
+      "v": "$47,473",
+      "chg": "▼ 4.5%",
+      "dir": "down",
       "c": "#fb923c"
     },
     {
       "k": "Ethereum",
-      "v": "$1,508",
-      "chg": "▲ 5.0%",
-      "dir": "up",
+      "v": "$1,471",
+      "chg": "▼ 1.0%",
+      "dir": "down",
       "c": "#818cf8"
     },
     {
       "k": "USD / ZAR",
-      "v": "R17.43",
+      "v": "R17.37",
       "chg": "spot",
       "dir": "up",
       "c": "#34d399"
     }
   ],
   "quote": {
-    "text": "It always seems impossible until it's done.",
-    "by": "Nelson Mandela"
+    "text": "The best way to predict the future is to create it.",
+    "by": "Peter Drucker"
   },
-  "joke": "Why don't scientists trust atoms? Because they make up everything.",
-  "edge": "Start with the problem, not the technology. The initiatives that pay off begin with one specific, costly business problem and a metric to move — not 'let's use AI.'",
+  "joke": "I told my computer I needed a break, and now it won't stop sending me KitKat ads.",
+  "edge": "Pilot small before you scale. Prove value on one workflow with a clear baseline before rolling anything out widely.",
   "headlines": [
     {
       "tag": "South Africa · Business",
       "c": "#34d399",
-      "date": "09 Dec 2026",
-      "title": "RSG Geldsake met Moneyweb – Woensdag 9 Desember 2026",
+      "date": "10 Dec 2026",
+      "title": "CompCom clears R229bn Global Unilever Foods deal",
       "source": "Moneyweb",
-      "summary": "Ryk van Niekerk – Moneyweb.",
-      "link": "https://www.moneyweb.co.za/moneyweb-radio/rsg-geldsake/rsg-geldsake-met-moneyweb-woensdag-9-desember-2026/"
+      "summary": "It’s a deal between a company based in the US and a company headquartered in the UK – ‘but everything and any business that operates with a direct impact on South Africans is our business’: Competition Commission spokesman Siyabulela Makunga.",
+      "link": "https://www.moneyweb.co.za/moneyweb-radio/safm-market-update/compcom-clears-r229bn-global-unilever-foods-deal/"
     },
     {
       "tag": "Crypto · Trading & Developments",
       "c": "#fb923c",
-      "date": "09 Dec 2026",
-      "title": "Bitcoin and Ethereum’s quantum race will heat up in 2027. Here’s what insiders expect",
+      "date": "10 Dec 2026",
+      "title": "Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "summary": "",
-      "link": "https://www.coindesk.com/tech/2026/12/09/bitcoin-and-ethereum-s-quantum-race-will-heat-up-in-2027-here-s-what-insiders-expect"
+      "link": "https://www.coindesk.com/policy/2026/12/10/wave-of-u-s-rules-coming-for-crypto-prediction-markets-in-2027-despite-legislative-gap"
     },
     {
       "tag": "AI Pulse",
       "c": "#818cf8",
-      "date": "09 Dec 2026",
-      "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+      "date": "10 Dec 2026",
+      "title": "Cryptography for normies",
       "source": "AI",
-      "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi.",
-      "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare"
+      "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty.",
+      "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai"
     }
   ],
   "concept": {
-    "title": "Large Language Models (LLMs)",
-    "body": "An LLM is trained on vast text to predict the next word, which is what lets it draft, summarise, and reason over language. It generates plausible text rather than looking up facts — hence its fluency and its habit of confident mistakes ('hallucinations').",
-    "takeaway": "Lean on LLMs for drafting and synthesis, and keep a human check on high-stakes outputs."
+    "title": "Retrieval-Augmented Generation (RAG)",
+    "body": "RAG feeds a model your own documents at question time so answers are grounded in your data instead of the model's memory. It's how you get an assistant that 'knows' your business without retraining it.",
+    "takeaway": "RAG is usually the cheapest route to a trustworthy internal assistant — start here before fine-tuning."
   }
 }

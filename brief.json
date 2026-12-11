@@ -1,66 +1,66 @@
 {
-  "date": "Thursday, 10 December 2026",
+  "date": "Friday, 11 December 2026",
   "watchlist": [
     {
       "k": "Bitcoin",
-      "v": "$47,473",
-      "chg": "▼ 4.5%",
+      "v": "$46,657",
+      "chg": "▼ 1.6%",
       "dir": "down",
       "c": "#fb923c"
     },
     {
       "k": "Ethereum",
-      "v": "$1,471",
-      "chg": "▼ 1.0%",
+      "v": "$1,442",
+      "chg": "▼ 1.3%",
       "dir": "down",
       "c": "#818cf8"
     },
     {
       "k": "USD / ZAR",
-      "v": "R17.37",
+      "v": "R17.55",
       "chg": "spot",
       "dir": "up",
       "c": "#34d399"
     }
   ],
   "quote": {
-    "text": "The best way to predict the future is to create it.",
-    "by": "Peter Drucker"
+    "text": "Discipline is the bridge between goals and accomplishment.",
+    "by": "Jim Rohn"
   },
-  "joke": "I told my computer I needed a break, and now it won't stop sending me KitKat ads.",
-  "edge": "Pilot small before you scale. Prove value on one workflow with a clear baseline before rolling anything out widely.",
+  "joke": "Why did the scarecrow win an award? He was outstanding in his field.",
+  "edge": "Fix data quality first. A modest model on clean, well-governed data beats a frontier model on a mess.",
   "headlines": [
     {
       "tag": "South Africa · Business",
       "c": "#34d399",
-      "date": "10 Dec 2026",
-      "title": "CompCom clears R229bn Global Unilever Foods deal",
+      "date": "11 Dec 2026",
+      "title": "RSG Geldsake met Moneyweb – Vrydag 11 Desember 2026",
       "source": "Moneyweb",
-      "summary": "It’s a deal between a company based in the US and a company headquartered in the UK – ‘but everything and any business that operates with a direct impact on South Africans is our business’: Competition Commission spokesman Siyabulela Makunga.",
-      "link": "https://www.moneyweb.co.za/moneyweb-radio/safm-market-update/compcom-clears-r229bn-global-unilever-foods-deal/"
+      "summary": "Ryk van Niekerk – Moneyweb.",
+      "link": "https://www.moneyweb.co.za/moneyweb-radio/rsg-geldsake/rsg-geldsake-met-moneyweb-vrydag-11-desember-2026/"
     },
     {
       "tag": "Crypto · Trading & Developments",
       "c": "#fb923c",
-      "date": "10 Dec 2026",
-      "title": "Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap",
+      "date": "11 Dec 2026",
+      "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "summary": "",
-      "link": "https://www.coindesk.com/policy/2026/12/10/wave-of-u-s-rules-coming-for-crypto-prediction-markets-in-2027-despite-legislative-gap"
+      "link": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027"
     },
     {
       "tag": "AI Pulse",
       "c": "#818cf8",
-      "date": "10 Dec 2026",
-      "title": "Cryptography for normies",
+      "date": "11 Dec 2026",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
       "source": "AI",
-      "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty.",
-      "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai"
+      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
     }
   ],
   "concept": {
-    "title": "Retrieval-Augmented Generation (RAG)",
-    "body": "RAG feeds a model your own documents at question time so answers are grounded in your data instead of the model's memory. It's how you get an assistant that 'knows' your business without retraining it.",
-    "takeaway": "RAG is usually the cheapest route to a trustworthy internal assistant — start here before fine-tuning."
+    "title": "AI Agents",
+    "body": "An agent is a model given tools and a goal, allowed to take multiple steps on its own — searching, calling systems, and acting. Power rises, but so does the need for guardrails and oversight.",
+    "takeaway": "Deploy agents on bounded, reversible tasks first; require approval before anything costly or irreversible."
   }
 }

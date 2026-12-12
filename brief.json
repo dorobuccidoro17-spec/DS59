@@ -1,66 +1,66 @@
 {
-  "date": "Friday, 11 December 2026",
+  "date": "Saturday, 12 December 2026",
   "watchlist": [
     {
       "k": "Bitcoin",
-      "v": "$46,657",
-      "chg": "▼ 1.6%",
-      "dir": "down",
+      "v": "$47,819",
+      "chg": "▲ 2.8%",
+      "dir": "up",
       "c": "#fb923c"
     },
     {
       "k": "Ethereum",
-      "v": "$1,442",
-      "chg": "▼ 1.3%",
-      "dir": "down",
+      "v": "$1,464",
+      "chg": "▲ 1.9%",
+      "dir": "up",
       "c": "#818cf8"
     },
     {
       "k": "USD / ZAR",
-      "v": "R17.55",
+      "v": "R17.46",
       "chg": "spot",
       "dir": "up",
       "c": "#34d399"
     }
   ],
   "quote": {
-    "text": "Discipline is the bridge between goals and accomplishment.",
-    "by": "Jim Rohn"
+    "text": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
+    "by": "Winston Churchill"
   },
-  "joke": "Why did the scarecrow win an award? He was outstanding in his field.",
-  "edge": "Fix data quality first. A modest model on clean, well-governed data beats a frontier model on a mess.",
+  "joke": "I would tell you a UDP joke, but you might not get it.",
+  "edge": "Upskill the team, don't just buy tools. Adoption, not licences, is where the return lives.",
   "headlines": [
     {
       "tag": "South Africa · Business",
       "c": "#34d399",
-      "date": "11 Dec 2026",
-      "title": "RSG Geldsake met Moneyweb – Vrydag 11 Desember 2026",
+      "date": "12 Dec 2026",
+      "title": "Bitcoin’s quantum computing scare raises a bigger question for the financial system",
       "source": "Moneyweb",
-      "summary": "Ryk van Niekerk – Moneyweb.",
-      "link": "https://www.moneyweb.co.za/moneyweb-radio/rsg-geldsake/rsg-geldsake-met-moneyweb-vrydag-11-desember-2026/"
+      "summary": "Anthropic identified theoretical weaknesses in some cryptographic assumptions, but its research did not show that Bitcoin or banks had been compromised.",
+      "link": "https://www.moneyweb.co.za/moneyweb-crypto/bitcoin/bitcoins-quantum-computing-scare-raises-a-bigger-question-for-the-financial-system/"
     },
     {
       "tag": "Crypto · Trading & Developments",
       "c": "#fb923c",
-      "date": "11 Dec 2026",
-      "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
+      "date": "12 Dec 2026",
+      "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "summary": "",
-      "link": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027"
+      "link": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits"
     },
     {
       "tag": "AI Pulse",
       "c": "#818cf8",
-      "date": "11 Dec 2026",
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "date": "12 Dec 2026",
+      "title": "Researchers derailed AI cyberattacks with video games",
       "source": "AI",
-      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly.",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
     }
   ],
   "concept": {
-    "title": "AI Agents",
-    "body": "An agent is a model given tools and a goal, allowed to take multiple steps on its own — searching, calling systems, and acting. Power rises, but so does the need for guardrails and oversight.",
-    "takeaway": "Deploy agents on bounded, reversible tasks first; require approval before anything costly or irreversible."
+    "title": "Fine-tuning vs Prompting",
+    "body": "Prompting steers a general model with instructions; fine-tuning retrains it on your examples. Prompting is faster and cheaper; fine-tuning suits narrow, repeated jobs.",
+    "takeaway": "Exhaust prompting and RAG before paying for fine-tuning — most needs never require it."
   }
 }

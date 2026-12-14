@@ -1,66 +1,66 @@
 {
-  "date": "Sunday, 13 December 2026",
+  "date": "Monday, 14 December 2026",
   "watchlist": [
     {
       "k": "Bitcoin",
-      "v": "$47,941",
-      "chg": "▲ 0.4%",
-      "dir": "up",
+      "v": "$46,410",
+      "chg": "▼ 3.0%",
+      "dir": "down",
       "c": "#fb923c"
     },
     {
       "k": "Ethereum",
-      "v": "$1,477",
-      "chg": "▲ 1.0%",
-      "dir": "up",
+      "v": "$1,424",
+      "chg": "▼ 3.4%",
+      "dir": "down",
       "c": "#818cf8"
     },
     {
       "k": "USD / ZAR",
-      "v": "R17.47",
+      "v": "R17.46",
       "chg": "spot",
       "dir": "up",
       "c": "#34d399"
     }
   ],
   "quote": {
-    "text": "Whatever you are, be a good one.",
-    "by": "Abraham Lincoln"
+    "text": "Opportunities don't happen. You create them.",
+    "by": "Chris Grosser"
   },
-  "joke": "Why do programmers prefer dark mode? Because light attracts bugs.",
-  "edge": "Assign clear AI ownership. Someone accountable for governance and outcomes prevents 'shadow AI' sprawl.",
+  "joke": "I'm reading a book about anti-gravity. It's impossible to put down.",
+  "edge": "Keep a human in the loop for high-stakes calls. Let AI draft and triage; let people decide.",
   "headlines": [
     {
       "tag": "South Africa · Business",
       "c": "#34d399",
-      "date": "13 Dec 2026",
-      "title": "Wall Street’s arms race for leveraged funds enters a new era",
+      "date": "14 Dec 2026",
+      "title": "Tech’s biggest wins and failures of 2026",
       "source": "Moneyweb",
-      "summary": "New leveraged products tied to crypto and commodities amplify daily gains and losses, taking speculative trading to new levels.",
-      "link": "https://www.moneyweb.co.za/news/international/wall-streets-arms-race-for-leveraged-funds-enters-a-new-era/"
+      "summary": "A ring on her finger stood out for Nafisa Akabor, tech journalist and founder of Recharged.co.za – ‘I literally stuck my hand out the window and tapped. It was the quickest way I've made a payment.’",
+      "link": "https://www.moneyweb.co.za/moneyweb-radio/safm-market-update/techs-biggest-wins-and-failures-of-2026/"
     },
     {
       "tag": "Crypto · Trading & Developments",
       "c": "#fb923c",
-      "date": "13 Dec 2026",
-      "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
+      "date": "14 Dec 2026",
+      "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "summary": "",
-      "link": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto"
+      "link": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action"
     },
     {
       "tag": "AI Pulse",
       "c": "#818cf8",
-      "date": "12 Dec 2026",
-      "title": "Researchers derailed AI cyberattacks with video games",
+      "date": "14 Dec 2026",
+      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
       "source": "AI",
-      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment.",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
     }
   ],
   "concept": {
-    "title": "Hallucinations & Reliability",
-    "body": "Models can state false things with total confidence because they optimise for plausible text, not truth. Reliability comes from grounding, verification steps, and human review.",
-    "takeaway": "For anything customer- or board-facing, design a checking step; never ship raw model output unverified."
+    "title": "Tokens & Context Windows",
+    "body": "Models read and bill in 'tokens' (word fragments), and a 'context window' caps how much they consider at once. Bigger context lets you feed more, but cost and latency rise with it.",
+    "takeaway": "Watch cost-per-task, not just cost-per-token — verbose prompts add up fast."
   }
 }

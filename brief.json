@@ -3,15 +3,15 @@
   "watchlist": [
     {
       "k": "Bitcoin",
-      "v": "$44,333",
-      "chg": "▼ 2.9%",
+      "v": "$42,832",
+      "chg": "▼ 4.7%",
       "dir": "down",
       "c": "#fb923c"
     },
     {
       "k": "Ethereum",
-      "v": "$1,385",
-      "chg": "▼ 0.2%",
+      "v": "$1,317",
+      "chg": "▼ 4.6%",
       "dir": "down",
       "c": "#818cf8"
     },
@@ -33,29 +33,29 @@
     {
       "tag": "South Africa · Business",
       "c": "#34d399",
-      "date": "15 Dec 2026",
-      "title": "El Niño, Agoa and the challenges facing agriculture in 2026",
+      "date": "16 Dec 2026",
+      "title": "Why Bitcoin’s creator could see a $52bn fortune frozen",
       "source": "Moneyweb",
-      "summary": "Wandile Sihlobo, Presidential Envoy on Agriculture and Land, reflects on the 2026 season, rising input costs, El Niño and progress in opening new markets amid geopolitical tensions.",
-      "link": "https://www.moneyweb.co.za/moneyweb-radio/safm-market-update/el-nino-agoa-and-the-challenges-facing-agriculture-in-2026/"
+      "summary": "The threat of quantum computing is forcing the crypto industry to confront one of its founding principles: absolute ownership.",
+      "link": "https://www.moneyweb.co.za/moneyweb-crypto/satoshis-52bn-fortune-looms-over-bitcoins-quantum-fight/"
     },
     {
       "tag": "Crypto · Trading & Developments",
       "c": "#fb923c",
-      "date": "15 Dec 2026",
-      "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
+      "date": "16 Dec 2026",
+      "title": "Bitcoin's obituaries are back, and that's a good thing",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "summary": "",
-      "link": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action"
+      "link": "https://www.coindesk.com/opinion/2026/12/16/bitcoin-s-obituaries-are-back-and-that-s-a-good-thing"
     },
     {
       "tag": "AI Pulse",
       "c": "#818cf8",
-      "date": "15 Dec 2026",
-      "title": "Gemini’s computer use is now free on Mac",
+      "date": "16 Dec 2026",
+      "title": "Photoshop and Lightroom will let you disable generative AI",
       "source": "AI",
-      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+      "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who…",
+      "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
     }
   ],
   "concept": {

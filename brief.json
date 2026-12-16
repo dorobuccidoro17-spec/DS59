@@ -1,66 +1,66 @@
 {
-  "date": "Monday, 14 December 2026",
+  "date": "Wednesday, 16 December 2026",
   "watchlist": [
     {
       "k": "Bitcoin",
-      "v": "$46,410",
-      "chg": "▼ 3.0%",
+      "v": "$44,333",
+      "chg": "▼ 2.9%",
       "dir": "down",
       "c": "#fb923c"
     },
     {
       "k": "Ethereum",
-      "v": "$1,424",
-      "chg": "▼ 3.4%",
+      "v": "$1,385",
+      "chg": "▼ 0.2%",
       "dir": "down",
       "c": "#818cf8"
     },
     {
       "k": "USD / ZAR",
-      "v": "R17.46",
+      "v": "R17.62",
       "chg": "spot",
       "dir": "up",
       "c": "#34d399"
     }
   ],
   "quote": {
-    "text": "Opportunities don't happen. You create them.",
-    "by": "Chris Grosser"
+    "text": "It always seems impossible until it's done.",
+    "by": "Nelson Mandela"
   },
-  "joke": "I'm reading a book about anti-gravity. It's impossible to put down.",
-  "edge": "Keep a human in the loop for high-stakes calls. Let AI draft and triage; let people decide.",
+  "joke": "Why don't scientists trust atoms? Because they make up everything.",
+  "edge": "Start with the problem, not the technology. The initiatives that pay off begin with one specific, costly business problem and a metric to move — not 'let's use AI.'",
   "headlines": [
     {
       "tag": "South Africa · Business",
       "c": "#34d399",
-      "date": "14 Dec 2026",
-      "title": "Tech’s biggest wins and failures of 2026",
+      "date": "15 Dec 2026",
+      "title": "El Niño, Agoa and the challenges facing agriculture in 2026",
       "source": "Moneyweb",
-      "summary": "A ring on her finger stood out for Nafisa Akabor, tech journalist and founder of Recharged.co.za – ‘I literally stuck my hand out the window and tapped. It was the quickest way I've made a payment.’",
-      "link": "https://www.moneyweb.co.za/moneyweb-radio/safm-market-update/techs-biggest-wins-and-failures-of-2026/"
+      "summary": "Wandile Sihlobo, Presidential Envoy on Agriculture and Land, reflects on the 2026 season, rising input costs, El Niño and progress in opening new markets amid geopolitical tensions.",
+      "link": "https://www.moneyweb.co.za/moneyweb-radio/safm-market-update/el-nino-agoa-and-the-challenges-facing-agriculture-in-2026/"
     },
     {
       "tag": "Crypto · Trading & Developments",
       "c": "#fb923c",
-      "date": "14 Dec 2026",
-      "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
+      "date": "15 Dec 2026",
+      "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "summary": "",
-      "link": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action"
+      "link": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action"
     },
     {
       "tag": "AI Pulse",
       "c": "#818cf8",
-      "date": "14 Dec 2026",
-      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+      "date": "15 Dec 2026",
+      "title": "Gemini’s computer use is now free on Mac",
       "source": "AI",
-      "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
     }
   ],
   "concept": {
-    "title": "Tokens & Context Windows",
-    "body": "Models read and bill in 'tokens' (word fragments), and a 'context window' caps how much they consider at once. Bigger context lets you feed more, but cost and latency rise with it.",
-    "takeaway": "Watch cost-per-task, not just cost-per-token — verbose prompts add up fast."
+    "title": "Large Language Models (LLMs)",
+    "body": "An LLM is trained on vast text to predict the next word, which is what lets it draft, summarise, and reason over language. It generates plausible text rather than looking up facts — hence its fluency and its habit of confident mistakes ('hallucinations').",
+    "takeaway": "Lean on LLMs for drafting and synthesis, and keep a human check on high-stakes outputs."
   }
 }

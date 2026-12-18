@@ -1,66 +1,66 @@
 {
-  "date": "Thursday, 17 December 2026",
+  "date": "Friday, 18 December 2026",
   "watchlist": [
     {
       "k": "Bitcoin",
-      "v": "$45,732",
-      "chg": "▲ 4.1%",
-      "dir": "up",
+      "v": "$44,551",
+      "chg": "▼ 1.8%",
+      "dir": "down",
       "c": "#fb923c"
     },
     {
       "k": "Ethereum",
-      "v": "$1,435",
-      "chg": "▲ 4.4%",
+      "v": "$1,438",
+      "chg": "▲ 1.1%",
       "dir": "up",
       "c": "#818cf8"
     },
     {
       "k": "USD / ZAR",
-      "v": "R17.70",
+      "v": "R17.68",
       "chg": "spot",
       "dir": "up",
       "c": "#34d399"
     }
   ],
   "quote": {
-    "text": "The best way to predict the future is to create it.",
-    "by": "Peter Drucker"
+    "text": "Discipline is the bridge between goals and accomplishment.",
+    "by": "Jim Rohn"
   },
-  "joke": "I told my computer I needed a break, and now it won't stop sending me KitKat ads.",
-  "edge": "Pilot small before you scale. Prove value on one workflow with a clear baseline before rolling anything out widely.",
+  "joke": "Why did the scarecrow win an award? He was outstanding in his field.",
+  "edge": "Fix data quality first. A modest model on clean, well-governed data beats a frontier model on a mess.",
   "headlines": [
     {
       "tag": "South Africa · Business",
       "c": "#34d399",
-      "date": "17 Dec 2026",
-      "title": "Selling alcohol while preaching road safety",
+      "date": "18 Dec 2026",
+      "title": "ESG isn’t retreating; it’s all about getting receipts",
       "source": "Moneyweb",
-      "summary": "The state of crime and safety in SA cities report 2026. Medical aid members are questioning the value for money.",
-      "link": "https://www.moneyweb.co.za/moneyweb-podcasts/moneyweb-midday/selling-alcohol-while-preaching-road-safety/"
+      "summary": "‘Our scorecard is based on data … It gives investors proof, not just promises’ – Michelle Green, Prescient Investment Management.",
+      "link": "https://www.moneyweb.co.za/moneyweb-podcasts/moneyweb-now/esg-isnt-retreating-its-all-about-getting-receipts/"
     },
     {
       "tag": "Crypto · Trading & Developments",
       "c": "#fb923c",
-      "date": "17 Dec 2026",
-      "title": "Live updates: Bitcoin reclaims $45,000 as dollar eases and tech stocks rally",
+      "date": "18 Dec 2026",
+      "title": "Live updates: Bitcoin slips to $44,000 as tech stocks hold most of Thursday’s gains",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "summary": "",
-      "link": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
+      "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
     },
     {
       "tag": "AI Pulse",
       "c": "#818cf8",
-      "date": "16 Dec 2026",
-      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "date": "18 Dec 2026",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
       "source": "AI",
-      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
     }
   ],
   "concept": {
-    "title": "Retrieval-Augmented Generation (RAG)",
-    "body": "RAG feeds a model your own documents at question time so answers are grounded in your data instead of the model's memory. It's how you get an assistant that 'knows' your business without retraining it.",
-    "takeaway": "RAG is usually the cheapest route to a trustworthy internal assistant — start here before fine-tuning."
+    "title": "AI Agents",
+    "body": "An agent is a model given tools and a goal, allowed to take multiple steps on its own — searching, calling systems, and acting. Power rises, but so does the need for guardrails and oversight.",
+    "takeaway": "Deploy agents on bounded, reversible tasks first; require approval before anything costly or irreversible."
   }
 }

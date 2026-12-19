@@ -1,66 +1,66 @@
 {
-  "date": "Friday, 18 December 2026",
+  "date": "Saturday, 19 December 2026",
   "watchlist": [
     {
       "k": "Bitcoin",
-      "v": "$44,551",
-      "chg": "▼ 1.8%",
-      "dir": "down",
+      "v": "$46,904",
+      "chg": "▲ 5.9%",
+      "dir": "up",
       "c": "#fb923c"
     },
     {
       "k": "Ethereum",
-      "v": "$1,438",
-      "chg": "▲ 1.1%",
+      "v": "$1,562",
+      "chg": "▲ 9.7%",
       "dir": "up",
       "c": "#818cf8"
     },
     {
       "k": "USD / ZAR",
-      "v": "R17.68",
+      "v": "R17.75",
       "chg": "spot",
       "dir": "up",
       "c": "#34d399"
     }
   ],
   "quote": {
-    "text": "Discipline is the bridge between goals and accomplishment.",
-    "by": "Jim Rohn"
+    "text": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
+    "by": "Winston Churchill"
   },
-  "joke": "Why did the scarecrow win an award? He was outstanding in his field.",
-  "edge": "Fix data quality first. A modest model on clean, well-governed data beats a frontier model on a mess.",
+  "joke": "I would tell you a UDP joke, but you might not get it.",
+  "edge": "Upskill the team, don't just buy tools. Adoption, not licences, is where the return lives.",
   "headlines": [
     {
       "tag": "South Africa · Business",
       "c": "#34d399",
-      "date": "18 Dec 2026",
-      "title": "ESG isn’t retreating; it’s all about getting receipts",
+      "date": "19 Dec 2026",
+      "title": "Lula emerges from G20 as Trump’s counterweight in the Americas",
       "source": "Moneyweb",
-      "summary": "‘Our scorecard is based on data … It gives investors proof, not just promises’ – Michelle Green, Prescient Investment Management.",
-      "link": "https://www.moneyweb.co.za/moneyweb-podcasts/moneyweb-now/esg-isnt-retreating-its-all-about-getting-receipts/"
+      "summary": "He skipped Trump’s Mar-a-Lago dinner, did not seek a meeting with the US president and withheld Brazil’s support for the summit declaration over its omissions on climate and trade.",
+      "link": "https://www.moneyweb.co.za/news/international/lula-emerges-from-g20-as-trumps-counterweight-in-the-americas/"
     },
     {
       "tag": "Crypto · Trading & Developments",
       "c": "#fb923c",
       "date": "18 Dec 2026",
-      "title": "Live updates: Bitcoin slips to $44,000 as tech stocks hold most of Thursday’s gains",
+      "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "summary": "",
-      "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
+      "link": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud"
     },
     {
       "tag": "AI Pulse",
       "c": "#818cf8",
       "date": "18 Dec 2026",
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
       "source": "AI",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure.",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for…",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
     }
   ],
   "concept": {
-    "title": "AI Agents",
-    "body": "An agent is a model given tools and a goal, allowed to take multiple steps on its own — searching, calling systems, and acting. Power rises, but so does the need for guardrails and oversight.",
-    "takeaway": "Deploy agents on bounded, reversible tasks first; require approval before anything costly or irreversible."
+    "title": "Fine-tuning vs Prompting",
+    "body": "Prompting steers a general model with instructions; fine-tuning retrains it on your examples. Prompting is faster and cheaper; fine-tuning suits narrow, repeated jobs.",
+    "takeaway": "Exhaust prompting and RAG before paying for fine-tuning — most needs never require it."
   }
 }

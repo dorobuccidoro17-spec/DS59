@@ -1,66 +1,66 @@
 {
-  "date": "Thursday, 24 December 2026",
+  "date": "Friday, 25 December 2026",
   "watchlist": [
     {
       "k": "Bitcoin",
-      "v": "$48,253",
-      "chg": "▲ 2.1%",
+      "v": "$50,336",
+      "chg": "▲ 4.4%",
       "dir": "up",
       "c": "#fb923c"
     },
     {
       "k": "Ethereum",
-      "v": "$1,561",
-      "chg": "▲ 2.7%",
+      "v": "$1,608",
+      "chg": "▲ 3.1%",
       "dir": "up",
       "c": "#818cf8"
     },
     {
       "k": "USD / ZAR",
-      "v": "R17.79",
+      "v": "R17.74",
       "chg": "spot",
       "dir": "up",
       "c": "#34d399"
     }
   ],
   "quote": {
-    "text": "The best way to predict the future is to create it.",
-    "by": "Peter Drucker"
+    "text": "Discipline is the bridge between goals and accomplishment.",
+    "by": "Jim Rohn"
   },
-  "joke": "I told my computer I needed a break, and now it won't stop sending me KitKat ads.",
-  "edge": "Pilot small before you scale. Prove value on one workflow with a clear baseline before rolling anything out widely.",
+  "joke": "Why did the scarecrow win an award? He was outstanding in his field.",
+  "edge": "Fix data quality first. A modest model on clean, well-governed data beats a frontier model on a mess.",
   "headlines": [
     {
       "tag": "South Africa · Business",
       "c": "#34d399",
-      "date": "24 Dec 2026",
-      "title": "Collect every rand, Mr Mayor, but protect Johannesburg’s name",
+      "date": "25 Dec 2026",
+      "title": "South Africa’s seven colours meal rises 3.5% to R1 012.53",
       "source": "Moneyweb",
-      "summary": "There is a better way to collect the same money. The City's credit control process already provides for notice before services are cut.",
-      "link": "https://www.moneyweb.co.za/moneyweb-opinion/soapbox/collect-every-rand-mr-mayor-but-protect-johannesburgs-name/"
+      "summary": "The basket rises from R978.46 in 2025, but remains below the latest annual inflation rate of 5.2%.",
+      "link": "https://www.moneyweb.co.za/news/south-africa/heres-how-the-cost-of-a-christmas-lunch-has-gone-up/"
     },
     {
       "tag": "Crypto · Trading & Developments",
       "c": "#fb923c",
-      "date": "24 Dec 2026",
-      "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
+      "date": "25 Dec 2026",
+      "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "summary": "",
-      "link": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next"
+      "link": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target"
     },
     {
       "tag": "AI Pulse",
       "c": "#818cf8",
       "date": "24 Dec 2026",
-      "title": "The night sky is not your server farm",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "source": "AI",
-      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them.",
-      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
     }
   ],
   "concept": {
-    "title": "Retrieval-Augmented Generation (RAG)",
-    "body": "RAG feeds a model your own documents at question time so answers are grounded in your data instead of the model's memory. It's how you get an assistant that 'knows' your business without retraining it.",
-    "takeaway": "RAG is usually the cheapest route to a trustworthy internal assistant — start here before fine-tuning."
+    "title": "AI Agents",
+    "body": "An agent is a model given tools and a goal, allowed to take multiple steps on its own — searching, calling systems, and acting. Power rises, but so does the need for guardrails and oversight.",
+    "takeaway": "Deploy agents on bounded, reversible tasks first; require approval before anything costly or irreversible."
   }
 }

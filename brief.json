@@ -1,66 +1,66 @@
 {
-  "date": "Friday, 25 December 2026",
+  "date": "Saturday, 26 December 2026",
   "watchlist": [
     {
       "k": "Bitcoin",
-      "v": "$50,336",
-      "chg": "▲ 4.4%",
-      "dir": "up",
+      "v": "$49,261",
+      "chg": "▼ 2.0%",
+      "dir": "down",
       "c": "#fb923c"
     },
     {
       "k": "Ethereum",
-      "v": "$1,608",
-      "chg": "▲ 3.1%",
-      "dir": "up",
+      "v": "$1,573",
+      "chg": "▼ 2.2%",
+      "dir": "down",
       "c": "#818cf8"
     },
     {
       "k": "USD / ZAR",
-      "v": "R17.74",
+      "v": "R17.73",
       "chg": "spot",
       "dir": "up",
       "c": "#34d399"
     }
   ],
   "quote": {
-    "text": "Discipline is the bridge between goals and accomplishment.",
-    "by": "Jim Rohn"
+    "text": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
+    "by": "Winston Churchill"
   },
-  "joke": "Why did the scarecrow win an award? He was outstanding in his field.",
-  "edge": "Fix data quality first. A modest model on clean, well-governed data beats a frontier model on a mess.",
+  "joke": "I would tell you a UDP joke, but you might not get it.",
+  "edge": "Upskill the team, don't just buy tools. Adoption, not licences, is where the return lives.",
   "headlines": [
     {
       "tag": "South Africa · Business",
       "c": "#34d399",
-      "date": "25 Dec 2026",
-      "title": "South Africa’s seven colours meal rises 3.5% to R1 012.53",
+      "date": "26 Dec 2026",
+      "title": "All-you-can-eat buffets are thriving in the age of GLP-1s",
       "source": "Moneyweb",
-      "summary": "The basket rises from R978.46 in 2025, but remains below the latest annual inflation rate of 5.2%.",
-      "link": "https://www.moneyweb.co.za/news/south-africa/heres-how-the-cost-of-a-christmas-lunch-has-gone-up/"
+      "summary": "The number of users in the UK is at about 3m, and could climb to 7m in 2027 as cheaper options hit the market and more drug varieties win government approval.",
+      "link": "https://www.moneyweb.co.za/news/international/all-you-can-eat-buffets-are-thriving-in-the-age-of-glp-1s/"
     },
     {
       "tag": "Crypto · Trading & Developments",
       "c": "#fb923c",
-      "date": "25 Dec 2026",
-      "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
+      "date": "26 Dec 2026",
+      "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "summary": "",
-      "link": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target"
+      "link": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life"
     },
     {
       "tag": "AI Pulse",
       "c": "#818cf8",
-      "date": "24 Dec 2026",
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "date": "25 Dec 2026",
+      "title": "Jensen Huang and the dark side of the founder myth",
       "source": "AI",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September.",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
     }
   ],
   "concept": {
-    "title": "AI Agents",
-    "body": "An agent is a model given tools and a goal, allowed to take multiple steps on its own — searching, calling systems, and acting. Power rises, but so does the need for guardrails and oversight.",
-    "takeaway": "Deploy agents on bounded, reversible tasks first; require approval before anything costly or irreversible."
+    "title": "Fine-tuning vs Prompting",
+    "body": "Prompting steers a general model with instructions; fine-tuning retrains it on your examples. Prompting is faster and cheaper; fine-tuning suits narrow, repeated jobs.",
+    "takeaway": "Exhaust prompting and RAG before paying for fine-tuning — most needs never require it."
   }
 }

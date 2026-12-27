@@ -1,52 +1,52 @@
 {
-  "date": "Saturday, 26 December 2026",
+  "date": "Sunday, 27 December 2026",
   "watchlist": [
     {
       "k": "Bitcoin",
-      "v": "$49,261",
-      "chg": "▼ 2.0%",
-      "dir": "down",
+      "v": "$49,740",
+      "chg": "▲ 1.1%",
+      "dir": "up",
       "c": "#fb923c"
     },
     {
       "k": "Ethereum",
-      "v": "$1,573",
-      "chg": "▼ 2.2%",
-      "dir": "down",
+      "v": "$1,590",
+      "chg": "▲ 1.2%",
+      "dir": "up",
       "c": "#818cf8"
     },
     {
       "k": "USD / ZAR",
-      "v": "R17.73",
+      "v": "R17.74",
       "chg": "spot",
       "dir": "up",
       "c": "#34d399"
     }
   ],
   "quote": {
-    "text": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
-    "by": "Winston Churchill"
+    "text": "Whatever you are, be a good one.",
+    "by": "Abraham Lincoln"
   },
-  "joke": "I would tell you a UDP joke, but you might not get it.",
-  "edge": "Upskill the team, don't just buy tools. Adoption, not licences, is where the return lives.",
+  "joke": "Why do programmers prefer dark mode? Because light attracts bugs.",
+  "edge": "Assign clear AI ownership. Someone accountable for governance and outcomes prevents 'shadow AI' sprawl.",
   "headlines": [
     {
       "tag": "South Africa · Business",
       "c": "#34d399",
-      "date": "26 Dec 2026",
-      "title": "All-you-can-eat buffets are thriving in the age of GLP-1s",
+      "date": "27 Dec 2026",
+      "title": "Why 2026 was still a good year for the climate",
       "source": "Moneyweb",
-      "summary": "The number of users in the UK is at about 3m, and could climb to 7m in 2027 as cheaper options hit the market and more drug varieties win government approval.",
-      "link": "https://www.moneyweb.co.za/news/international/all-you-can-eat-buffets-are-thriving-in-the-age-of-glp-1s/"
+      "summary": "The COP talks might have fallen apart, but the world made some inroads in renewable energy and climate tech funding.",
+      "link": "https://www.moneyweb.co.za/news/international/why-2026-was-still-a-good-year-for-the-climate/"
     },
     {
       "tag": "Crypto · Trading & Developments",
       "c": "#fb923c",
       "date": "26 Dec 2026",
-      "title": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "summary": "",
-      "link": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life"
+      "link": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds"
     },
     {
       "tag": "AI Pulse",
@@ -59,8 +59,8 @@
     }
   ],
   "concept": {
-    "title": "Fine-tuning vs Prompting",
-    "body": "Prompting steers a general model with instructions; fine-tuning retrains it on your examples. Prompting is faster and cheaper; fine-tuning suits narrow, repeated jobs.",
-    "takeaway": "Exhaust prompting and RAG before paying for fine-tuning — most needs never require it."
+    "title": "Hallucinations & Reliability",
+    "body": "Models can state false things with total confidence because they optimise for plausible text, not truth. Reliability comes from grounding, verification steps, and human review.",
+    "takeaway": "For anything customer- or board-facing, design a checking step; never ship raw model output unverified."
   }
 }

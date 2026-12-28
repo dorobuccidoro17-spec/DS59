@@ -1,18 +1,18 @@
 {
-  "date": "Sunday, 27 December 2026",
+  "date": "Monday, 28 December 2026",
   "watchlist": [
     {
       "k": "Bitcoin",
-      "v": "$49,740",
-      "chg": "▲ 1.1%",
-      "dir": "up",
+      "v": "$48,599",
+      "chg": "▼ 1.9%",
+      "dir": "down",
       "c": "#fb923c"
     },
     {
       "k": "Ethereum",
-      "v": "$1,590",
-      "chg": "▲ 1.2%",
-      "dir": "up",
+      "v": "$1,542",
+      "chg": "▼ 2.5%",
+      "dir": "down",
       "c": "#818cf8"
     },
     {
@@ -24,43 +24,43 @@
     }
   ],
   "quote": {
-    "text": "Whatever you are, be a good one.",
-    "by": "Abraham Lincoln"
+    "text": "Opportunities don't happen. You create them.",
+    "by": "Chris Grosser"
   },
-  "joke": "Why do programmers prefer dark mode? Because light attracts bugs.",
-  "edge": "Assign clear AI ownership. Someone accountable for governance and outcomes prevents 'shadow AI' sprawl.",
+  "joke": "I'm reading a book about anti-gravity. It's impossible to put down.",
+  "edge": "Keep a human in the loop for high-stakes calls. Let AI draft and triage; let people decide.",
   "headlines": [
     {
       "tag": "South Africa · Business",
       "c": "#34d399",
-      "date": "27 Dec 2026",
-      "title": "Why 2026 was still a good year for the climate",
+      "date": "28 Dec 2026",
+      "title": "US launches ‘precision strike’ on sites in Cuba",
       "source": "Moneyweb",
-      "summary": "The COP talks might have fallen apart, but the world made some inroads in renewable energy and climate tech funding.",
-      "link": "https://www.moneyweb.co.za/news/international/why-2026-was-still-a-good-year-for-the-climate/"
+      "summary": "Trump says the action was ‘completely successful’ and ‘all offensive weapons’ have been eliminated and destroyed.",
+      "link": "https://www.moneyweb.co.za/news/economy/us-launches-precision-strike-on-sites-in-cuba/"
     },
     {
       "tag": "Crypto · Trading & Developments",
       "c": "#fb923c",
-      "date": "26 Dec 2026",
-      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+      "date": "28 Dec 2026",
+      "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "summary": "",
-      "link": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds"
+      "link": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns"
     },
     {
       "tag": "AI Pulse",
       "c": "#818cf8",
-      "date": "25 Dec 2026",
-      "title": "Jensen Huang and the dark side of the founder myth",
+      "date": "28 Dec 2026",
+      "title": "I’m ready to hand my inbox over to AI",
       "source": "AI",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day.",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
     }
   ],
   "concept": {
-    "title": "Hallucinations & Reliability",
-    "body": "Models can state false things with total confidence because they optimise for plausible text, not truth. Reliability comes from grounding, verification steps, and human review.",
-    "takeaway": "For anything customer- or board-facing, design a checking step; never ship raw model output unverified."
+    "title": "Tokens & Context Windows",
+    "body": "Models read and bill in 'tokens' (word fragments), and a 'context window' caps how much they consider at once. Bigger context lets you feed more, but cost and latency rise with it.",
+    "takeaway": "Watch cost-per-task, not just cost-per-token — verbose prompts add up fast."
   }
 }

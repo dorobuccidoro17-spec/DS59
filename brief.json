@@ -1,66 +1,66 @@
 {
-  "date": "Monday, 28 December 2026",
+  "date": "Tuesday, 29 December 2026",
   "watchlist": [
     {
       "k": "Bitcoin",
-      "v": "$48,599",
-      "chg": "▼ 1.9%",
+      "v": "$48,273",
+      "chg": "▼ 0.0%",
       "dir": "down",
       "c": "#fb923c"
     },
     {
       "k": "Ethereum",
-      "v": "$1,542",
-      "chg": "▼ 2.5%",
-      "dir": "down",
+      "v": "$1,548",
+      "chg": "▲ 0.8%",
+      "dir": "up",
       "c": "#818cf8"
     },
     {
       "k": "USD / ZAR",
-      "v": "R17.74",
+      "v": "R17.84",
       "chg": "spot",
       "dir": "up",
       "c": "#34d399"
     }
   ],
   "quote": {
-    "text": "Opportunities don't happen. You create them.",
-    "by": "Chris Grosser"
+    "text": "Everything you've ever wanted is on the other side of fear.",
+    "by": "George Addair"
   },
-  "joke": "I'm reading a book about anti-gravity. It's impossible to put down.",
-  "edge": "Keep a human in the loop for high-stakes calls. Let AI draft and triage; let people decide.",
+  "joke": "Parallel lines have so much in common. It's a shame they'll never meet.",
+  "edge": "Measure ROI against a baseline. If you can't state the before-and-after number, you can't defend the spend.",
   "headlines": [
     {
       "tag": "South Africa · Business",
       "c": "#34d399",
-      "date": "28 Dec 2026",
-      "title": "US launches ‘precision strike’ on sites in Cuba",
+      "date": "29 Dec 2026",
+      "title": "Mugg & Bean targets 150 new outlets as it turns 30",
       "source": "Moneyweb",
-      "summary": "Trump says the action was ‘completely successful’ and ‘all offensive weapons’ have been eliminated and destroyed.",
-      "link": "https://www.moneyweb.co.za/news/economy/us-launches-precision-strike-on-sites-in-cuba/"
+      "summary": "Eyes smaller, faster store formats to meet changing consumer habits and growing demand for convenience.",
+      "link": "https://www.moneyweb.co.za/news/companies-and-deals/december-subbed-mugg-bean-targets-150-new-outlets-as-it-turns-30/"
     },
     {
       "tag": "Crypto · Trading & Developments",
       "c": "#fb923c",
-      "date": "28 Dec 2026",
-      "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
+      "date": "29 Dec 2026",
+      "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "summary": "",
-      "link": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns"
+      "link": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve"
     },
     {
       "tag": "AI Pulse",
       "c": "#818cf8",
-      "date": "28 Dec 2026",
-      "title": "I’m ready to hand my inbox over to AI",
+      "date": "29 Dec 2026",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
       "source": "AI",
-      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day.",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents"
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot?",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
     }
   ],
   "concept": {
-    "title": "Tokens & Context Windows",
-    "body": "Models read and bill in 'tokens' (word fragments), and a 'context window' caps how much they consider at once. Bigger context lets you feed more, but cost and latency rise with it.",
-    "takeaway": "Watch cost-per-task, not just cost-per-token — verbose prompts add up fast."
+    "title": "AI Governance & the EU AI Act",
+    "body": "Regulators increasingly require transparency, documentation, and risk classification for AI systems. Compliance is shifting from a legal afterthought to part of how you design and deploy.",
+    "takeaway": "Name an owner, document your models and data, and monitor use before you scale."
   }
 }

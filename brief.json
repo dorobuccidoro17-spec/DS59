@@ -1,66 +1,66 @@
 {
-  "date": "Wednesday, 30 December 2026",
+  "date": "Thursday, 31 December 2026",
   "watchlist": [
     {
       "k": "Bitcoin",
-      "v": "$48,616",
-      "chg": "▲ 0.5%",
+      "v": "$50,944",
+      "chg": "▲ 4.7%",
       "dir": "up",
       "c": "#fb923c"
     },
     {
       "k": "Ethereum",
-      "v": "$1,575",
-      "chg": "▲ 1.6%",
+      "v": "$1,638",
+      "chg": "▲ 3.9%",
       "dir": "up",
       "c": "#818cf8"
     },
     {
       "k": "USD / ZAR",
-      "v": "R17.88",
+      "v": "R17.95",
       "chg": "spot",
       "dir": "up",
       "c": "#34d399"
     }
   ],
   "quote": {
-    "text": "It always seems impossible until it's done.",
-    "by": "Nelson Mandela"
+    "text": "The best way to predict the future is to create it.",
+    "by": "Peter Drucker"
   },
-  "joke": "Why don't scientists trust atoms? Because they make up everything.",
-  "edge": "Start with the problem, not the technology. The initiatives that pay off begin with one specific, costly business problem and a metric to move — not 'let's use AI.'",
+  "joke": "I told my computer I needed a break, and now it won't stop sending me KitKat ads.",
+  "edge": "Pilot small before you scale. Prove value on one workflow with a clear baseline before rolling anything out widely.",
   "headlines": [
     {
       "tag": "South Africa · Business",
       "c": "#34d399",
-      "date": "30 Dec 2026",
-      "title": "SA needs another R12.8bn for student funding",
+      "date": "31 Dec 2026",
+      "title": "Gold set for worst year since 2013 as war and rate hikes bite",
       "source": "Moneyweb",
-      "summary": "In addition to the R52.6bn already allocated for 2027 – minister.",
-      "link": "https://www.moneyweb.co.za/news/south-africa/sa-needs-another-r12-8bn-for-student-funding/"
+      "summary": "Spot gold is down nearly 18% since January; the dollar, bond yields and inflation-fighting policy have reversed forces behind its multiyear rally.",
+      "link": "https://www.moneyweb.co.za/news/markets/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite/"
     },
     {
       "tag": "Crypto · Trading & Developments",
       "c": "#fb923c",
-      "date": "30 Dec 2026",
-      "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
+      "date": "31 Dec 2026",
+      "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "summary": "",
-      "link": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms"
+      "link": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out"
     },
     {
       "tag": "AI Pulse",
       "c": "#818cf8",
-      "date": "30 Dec 2026",
-      "title": "The year AI hacked it all",
+      "date": "31 Dec 2026",
+      "title": "2026’s biggest power play",
       "source": "AI",
-      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them.",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project.",
+      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
     }
   ],
   "concept": {
-    "title": "Large Language Models (LLMs)",
-    "body": "An LLM is trained on vast text to predict the next word, which is what lets it draft, summarise, and reason over language. It generates plausible text rather than looking up facts — hence its fluency and its habit of confident mistakes ('hallucinations').",
-    "takeaway": "Lean on LLMs for drafting and synthesis, and keep a human check on high-stakes outputs."
+    "title": "Retrieval-Augmented Generation (RAG)",
+    "body": "RAG feeds a model your own documents at question time so answers are grounded in your data instead of the model's memory. It's how you get an assistant that 'knows' your business without retraining it.",
+    "takeaway": "RAG is usually the cheapest route to a trustworthy internal assistant — start here before fine-tuning."
   }
 }

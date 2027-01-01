@@ -1,23 +1,23 @@
 {
-  "date": "Thursday, 31 December 2026",
+  "date": "Friday, 01 January 2027",
   "watchlist": [
     {
       "k": "Bitcoin",
-      "v": "$50,944",
-      "chg": "▲ 4.7%",
-      "dir": "up",
+      "v": "$49,468",
+      "chg": "▼ 2.8%",
+      "dir": "down",
       "c": "#fb923c"
     },
     {
       "k": "Ethereum",
-      "v": "$1,638",
-      "chg": "▲ 3.9%",
-      "dir": "up",
+      "v": "$1,619",
+      "chg": "▼ 0.9%",
+      "dir": "down",
       "c": "#818cf8"
     },
     {
       "k": "USD / ZAR",
-      "v": "R17.95",
+      "v": "R18.02",
       "chg": "spot",
       "dir": "up",
       "c": "#34d399"
@@ -34,28 +34,28 @@
       "tag": "South Africa · Business",
       "c": "#34d399",
       "date": "31 Dec 2026",
-      "title": "Gold set for worst year since 2013 as war and rate hikes bite",
+      "title": "Tokyo is being reshaped by a historic real estate boom",
       "source": "Moneyweb",
-      "summary": "Spot gold is down nearly 18% since January; the dollar, bond yields and inflation-fighting policy have reversed forces behind its multiyear rally.",
-      "link": "https://www.moneyweb.co.za/news/markets/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite/"
+      "summary": "Rising property costs are squeezing out independent shops, while new residents bring chain stores and redevelopment to neighbourhoods such as Shin-Koiwa.",
+      "link": "https://www.moneyweb.co.za/news/international/tokyo-is-being-reshaped-by-a-historic-real-estate-boom/"
     },
     {
       "tag": "Crypto · Trading & Developments",
       "c": "#fb923c",
       "date": "31 Dec 2026",
-      "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+      "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "summary": "",
-      "link": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out"
+      "link": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes"
     },
     {
       "tag": "AI Pulse",
       "c": "#818cf8",
-      "date": "31 Dec 2026",
-      "title": "2026’s biggest power play",
+      "date": "01 Jan 2027",
+      "title": "Meet the new tech laws of 2027",
       "source": "AI",
-      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project.",
-      "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and…",
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
     }
   ],
   "concept": {

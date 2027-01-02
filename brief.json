@@ -1,17 +1,17 @@
 {
-  "date": "Friday, 01 January 2027",
+  "date": "Saturday, 02 January 2027",
   "watchlist": [
     {
       "k": "Bitcoin",
-      "v": "$49,468",
-      "chg": "▼ 2.8%",
+      "v": "$47,129",
+      "chg": "▼ 4.7%",
       "dir": "down",
       "c": "#fb923c"
     },
     {
       "k": "Ethereum",
-      "v": "$1,619",
-      "chg": "▼ 0.9%",
+      "v": "$1,531",
+      "chg": "▼ 5.1%",
       "dir": "down",
       "c": "#818cf8"
     },
@@ -24,43 +24,43 @@
     }
   ],
   "quote": {
-    "text": "The best way to predict the future is to create it.",
-    "by": "Peter Drucker"
+    "text": "Discipline is the bridge between goals and accomplishment.",
+    "by": "Jim Rohn"
   },
-  "joke": "I told my computer I needed a break, and now it won't stop sending me KitKat ads.",
-  "edge": "Pilot small before you scale. Prove value on one workflow with a clear baseline before rolling anything out widely.",
+  "joke": "Why did the scarecrow win an award? He was outstanding in his field.",
+  "edge": "Fix data quality first. A modest model on clean, well-governed data beats a frontier model on a mess.",
   "headlines": [
     {
       "tag": "South Africa · Business",
       "c": "#34d399",
-      "date": "31 Dec 2026",
-      "title": "Tokyo is being reshaped by a historic real estate boom",
+      "date": "02 Jan 2027",
+      "title": "Dubai, Abu Dhabi partially close airspace as US-Iran conflict flares up",
       "source": "Moneyweb",
-      "summary": "Rising property costs are squeezing out independent shops, while new residents bring chain stores and redevelopment to neighbourhoods such as Shin-Koiwa.",
-      "link": "https://www.moneyweb.co.za/news/international/tokyo-is-being-reshaped-by-a-historic-real-estate-boom/"
+      "summary": "The United Arab Emirates partially closed its airspace for the first time in several months after renewed US and Israel strikes across Iran prompted retaliatory attacks by the Islamic republic, risking renewed disruption to one of the most-used air corridors on the planet. Flights heading into Dubai International…",
+      "link": "https://www.moneyweb.co.za/news-fast-news/dubai-abu-dhabi-partially-close-airspace-as-us-iran-conflict-flares-up/"
     },
     {
       "tag": "Crypto · Trading & Developments",
       "c": "#fb923c",
-      "date": "31 Dec 2026",
-      "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
+      "date": "02 Jan 2027",
+      "title": "Bitcoin sinks to $47,000 as U.S. unleashes fresh attacks on Iran",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
       "summary": "",
-      "link": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes"
+      "link": "https://www.coindesk.com/markets/2027/01/01/bitcoin-sinks-to-usd47-000-as-u-s-unleashes-fresh-attacks-on-iran"
     },
     {
       "tag": "AI Pulse",
       "c": "#818cf8",
       "date": "01 Jan 2027",
-      "title": "Meet the new tech laws of 2027",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
       "source": "AI",
-      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and…",
-      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said.",
+      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
     }
   ],
   "concept": {
-    "title": "Retrieval-Augmented Generation (RAG)",
-    "body": "RAG feeds a model your own documents at question time so answers are grounded in your data instead of the model's memory. It's how you get an assistant that 'knows' your business without retraining it.",
-    "takeaway": "RAG is usually the cheapest route to a trustworthy internal assistant — start here before fine-tuning."
+    "title": "AI Agents",
+    "body": "An agent is a model given tools and a goal, allowed to take multiple steps on its own — searching, calling systems, and acting. Power rises, but so does the need for guardrails and oversight.",
+    "takeaway": "Deploy agents on bounded, reversible tasks first; require approval before anything costly or irreversible."
   }
 }
